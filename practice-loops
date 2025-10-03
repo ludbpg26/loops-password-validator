@@ -31,7 +31,7 @@ password  = readlineSync.question("Please enter your Password");
 } else {
  console.log("You are signed in with the new password.");
 } 
-} while(password.length < 8 || hasUpperCase || hasNumber); 
+} while(password.length < 8 && hasUpperCase && hasNumber); 
 
 
 
