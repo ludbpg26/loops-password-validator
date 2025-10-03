@@ -19,7 +19,7 @@ const readlineSync = require('readline-sync');
 
 let password = "";
 const hasUpperCase = /[A-Z]/
-const hasNumber = Number()
+const hasNumber = Number/[0-9]/
 
 do {
 password  = readlineSync.question("Please enter your Password");
